@@ -13,7 +13,6 @@ class Solution {
         return max;
     }
     public int maxSubArray(int[] array) {
-        int maxAnswer = SumArray(array);
-    return maxAnswer;
+        return SumArray(array);
     }
 }
