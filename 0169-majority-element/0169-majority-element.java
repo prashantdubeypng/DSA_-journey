@@ -1,30 +1,16 @@
 import java.util.HashMap;
-
+// for optimal approach need to use the boye bore algorithm
 class Solution {
-    public int majorityElement(int[] nums) {
+    public int majorityElement(int[] arr) {
 
-        HashMap<Integer, Integer> set = new HashMap<>();
-
-        for (int i = 0; i < nums.length; i++) {
-
-            if (set.containsKey(nums[i])) {
-                int key = nums[i];
-
-                set.put(key, set.get(key) + 1);
-
-                if (set.get(key) > nums.length / 2) {
-                    return key;
-                }
-            } 
-            else {
-                set.put(nums[i], 1);
-
-                if (1 > nums.length / 2) {
-                    return nums[i];
-                }
+        HashMap<Integer,Integer> map = new HashMap<>();
+        for(int i:arr){
+            map.put(i,map.getOrDefault(i,0)+1);
+            int key = map.get(i);
+            if (key> arr.length/2){
+                return i;
             }
         }
-
         return -1;
     }
 }
