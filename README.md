@@ -9,11 +9,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/prashantdubeypng/DSA_-journey/tree/master/0001-two-sum) |
 | [0053-maximum-subarray](https://github.com/prashantdubeypng/DSA_-journey/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/prashantdubeypng/DSA_-journey/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/prashantdubeypng/DSA_-journey/tree/master/0229-majority-element-ii) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/prashantdubeypng/DSA_-journey/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/prashantdubeypng/DSA_-journey/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/prashantdubeypng/DSA_-journey/tree/master/0229-majority-element-ii) |
 ## Database
 |  |
 | ------- |
@@ -31,14 +33,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/prashantdubeypng/DSA_-journey/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/prashantdubeypng/DSA_-journey/tree/master/0229-majority-element-ii) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/prashantdubeypng/DSA_-journey/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/prashantdubeypng/DSA_-journey/tree/master/0229-majority-element-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/prashantdubeypng/DSA_-journey/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/prashantdubeypng/DSA_-journey/tree/master/0229-majority-element-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
