@@ -3,14 +3,20 @@ import java.util.HashMap;
 class Solution {
     public int majorityElement(int[] arr) {
 
-        HashMap<Integer,Integer> map = new HashMap<>();
+        int can = 0;
+        int count = 0;
         for(int i:arr){
-            map.put(i,map.getOrDefault(i,0)+1);
-            int key = map.get(i);
-            if (key> arr.length/2){
-                return i;
+            if (count ==0){
+                can = i;
+            }
+            if (i == can){
+                count++;
+            }
+            else{
+                count --;
             }
         }
-        return -1;
+        // System.out.println(count);
+        return can;
     }
 }
